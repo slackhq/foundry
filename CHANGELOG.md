@@ -4,10 +4,17 @@ Changelog
 **Unreleased**
 --------------
 
-- Raise JVM target across all targets to `25`.
-- Apple Silicon thermals logging now reads the thermal state through FFM rather than JNA+embedded dylib.
-
 0.38.0
+------
+
+_2026-12-01_
+
+- **Behavior change**: Raise JVM target across all targets to `25`.
+- Apple Silicon thermals logging now reads the thermal state through FFM rather than JNA+embedded dylib.
+- Update jackson-databind to `2.23.0` in foundry-cli to override the outdated version pulled in by Bugsnag.
+- Build against Gradle `9.9.1`.
+
+0.37.4
 ------
 
 _2026-10-27_
