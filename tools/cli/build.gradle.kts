@@ -55,6 +55,11 @@ dependencies {
   implementation(project(":tools:foundry-common"))
   implementation(libs.autoService.annotations)
   implementation(libs.bugsnag)
+  // Bugsnag pulls in a vulnerable jackson-databind (2.14.1). Depend on a patched version directly
+  // so
+  // consumers resolve it regardless of resolution strategy (Gradle, Maven, coursier, kotlin
+  // scripts).
+  implementation(libs.jackson.databind)
   implementation(libs.kotlin.reflect)
   implementation(libs.kotlinShell)
   implementation(libs.kotlinx.serialization.core)

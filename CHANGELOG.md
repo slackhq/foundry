@@ -4,6 +4,8 @@ Changelog
 **Unreleased**
 --------------
 
+- **Fix**: foundry-cli now depends directly on jackson-databind `2.23.0`, overriding the vulnerable `2.14.1` that Bugsnag pulls in transitively (CVE-2026-68497, CVE-2026-19032).
+
 0.38.0
 ------
 
