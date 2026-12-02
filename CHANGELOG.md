@@ -4,6 +4,13 @@ Changelog
 **Unreleased**
 --------------
 
+0.37.5
+------
+
+_2026-12-02_
+
+- Update jackson-databind to `2.23.0` in foundry-cli to override the outdated version pulled in by Bugsnag.
+
 0.38.0
 ------
 
